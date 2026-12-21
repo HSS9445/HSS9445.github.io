@@ -28,6 +28,17 @@
   text-shadow: 0 2px 12px rgba(0, 0, 0, .5);
 }
 
+#site-subtitle::after {
+  content: "|";
+  margin-left: 2px;
+  color: #D8B878;
+  animation: yh-blink 1s step-end infinite;
+}
+
+@keyframes yh-blink {
+  50% { opacity: 0; }
+}
+
 #site-info {
   position: relative;
   z-index: 2;
