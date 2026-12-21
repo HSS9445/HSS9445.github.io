@@ -1,0 +1,56 @@
+/* yehaoran-blog — moonlit ink-wash refinement */
+
+#page-header {
+  position: relative;
+  background-position: center 42% !important;
+  background-size: cover !important;
+}
+
+#page-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 26, 28, .18) 0%, rgba(6, 26, 28, .48) 100%);
+  pointer-events: none;
+}
+
+#site-title,
+#page-header .site-title {
+  color: #F7F3E8 !important;
+  letter-spacing: .08em;
+  text-shadow: 0 3px 22px rgba(0, 0, 0, .55);
+}
+
+#site-subtitle,
+#page-header .site-subtitle {
+  color: #EBD9B0 !important;
+  letter-spacing: .12em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .5);
+}
+
+#site-info {
+  position: relative;
+  z-index: 2;
+}
+
+.card-widget {
+  border-radius: 14px !important;
+  box-shadow: 0 6px 26px rgba(6, 26, 28, .12) !important;
+}
+
+.author-info-name {
+  color: #D8B878 !important;
+  letter-spacing: .04em;
+}
+
+.avatar-img img {
+  border: 2px solid rgba(216, 184, 120, .65) !important;
+}
+
+.scroll-down-effects {
+  color: #EBD9B0 !important;
+}
+
+#footer {
+  letter-spacing: .08em;
+}
