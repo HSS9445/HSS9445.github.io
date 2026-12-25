@@ -65,3 +65,25 @@
 #footer {
   letter-spacing: .08em;
 }
+
+/* 首页紧凑布局：让封面与三篇文章列表同屏呈现 */
+#page-header.full_page {
+  background-attachment: scroll !important;
+  background-position: center 42% !important;
+}
+
+#page-header.full_page #site-info {
+  top: 38% !important;
+}
+
+#recent-posts {
+  margin-top: 16px !important;
+}
+
+#recent-posts .recent-post-item {
+  margin-bottom: 10px !important;
+}
+
+#recent-posts .recent-post-item > .recent-post-info > .content {
+  -webkit-line-clamp: 1 !important;
+}
