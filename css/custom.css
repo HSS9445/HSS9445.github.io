@@ -81,9 +81,6 @@
 }
 
 #recent-posts .recent-post-item {
+  height: 12em !important;
   margin-bottom: 10px !important;
-}
-
-#recent-posts .recent-post-item > .recent-post-info > .content {
-  -webkit-line-clamp: 1 !important;
 }
